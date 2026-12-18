@@ -13,7 +13,7 @@ and speaks the reply through the robot's speaker.
 **This README is for V2**, the current robot: a 3D-printed neck and head, a
 bigger screen, and the speaker in the head. **V1**, the first build with an
 off-the-shelf pan-tilt bracket and a breadboard (no 3D printing), is frozen
-as the [v1.0 release](https://github.com/cgro00/desk-robot/releases/tag/v1.0):
+as the [v1.0 release](https://github.com/EMIL-code-getin/desk-robot/releases/tag/v1.0):
 its README and code there are a permanent snapshot of that build. Each video
 matches the version it was made with. [CHANGELOG.md](CHANGELOG.md) lists what
 changed between versions.

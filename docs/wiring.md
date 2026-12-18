@@ -6,7 +6,7 @@ speaker in the head. Every connection is in the README's
 website adds the print files, the board files, a wiring diagram and an
 illustrated assembly guide. V1's breadboard wiring for the off-the-shelf
 pan-tilt bracket is in the
-[v1.0 release](https://github.com/cgro00/desk-robot/releases/tag/v1.0).
+[v1.0 release](https://github.com/EMIL-code-getin/desk-robot/releases/tag/v1.0).
 
 The firmware's pin assignments are in `firmware/include/config.h`.
 
